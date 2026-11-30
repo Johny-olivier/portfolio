@@ -15,7 +15,7 @@ export default [
       "about",
       "yourself"
     ],
-    "text": "Étudiant en développement informatique à IT University, passionné par le développement web, curieux, rigoureux et orienté solution. Je cherche à contribuer à des projets concrets et à apprendre en continu. Je souhaite contribuer au développement d’applications web et renforcer ma pratique au sein d’une équipe technique."
+    "text": "Étudiant en Licence 3 informatique à IT University Andoharanofotsy et bénéficiaire du Programme SESAME Ambatoroka, avec une pratique autonome en PHP, Java, JavaScript et d’autres langages de programmation. Je souhaite contribuer au développement d’applications web et renforcer ma pratique au sein d’une équipe dynamique, professionnelle et ambitieuse."
   },
   {
     "id": "contact",
@@ -31,7 +31,7 @@ export default [
       "ecrire",
       "recruter"
     ],
-    "text": "E-mail : ainambininajohnyolivier@gmail.com. Téléphones : 038 32 197 87 / 037 43 981 73. GitHub : https://github.com/Johny-olivier."
+    "text": "E-mail : ainambininajohnyolivier@gmail.com. Téléphones : 038 32 197 87 / 033 55 557 60. GitHub : https://github.com/Johny-olivier."
   },
   {
     "id": "lieu",
@@ -77,7 +77,7 @@ export default [
       "football",
       "jeux video"
     ],
-    "text": "Centres d’intérêt : Jeux vidéo, Basketball."
+    "text": "Centres d’intérêt : Jeux vidéo, Basketball, Football."
   },
   {
     "id": "disponibilite",
@@ -95,14 +95,36 @@ export default [
       "travail",
       "embauche"
     ],
-    "text": "Je souhaite contribuer au développement d’applications web et renforcer ma pratique au sein d’une équipe technique. Le CV ne précise ni date de disponibilité, ni rémunération, ni type de contrat souhaité : contactez Johny pour en discuter."
+    "text": "Je souhaite contribuer au développement d’applications web et renforcer ma pratique au sein d’une équipe dynamique, professionnelle et ambitieuse. Le CV ne précise ni date de disponibilité, ni rémunération, ni type de contrat souhaité : contactez Johny pour en discuter."
+  },
+  {
+    "id": "frontend",
+    "title": "Frontend",
+    "section": "skill-frontend",
+    "keywords": [
+      "html5",
+      "css3",
+      "javascript (es6+)",
+      "react",
+      "vue.js",
+      "tailwind css",
+      "bootstrap 5",
+      "angular",
+      "typescript",
+      "competences",
+      "niveau",
+      "stack",
+      "technologies",
+      "skills"
+    ],
+    "text": "HTML5, CSS3, JavaScript (ES6+), React, Vue.js, Tailwind CSS, Bootstrap 5, Angular, TypeScript. Avancé : HTML5, CSS3, JavaScript (ES6+). Intermédiaire : React, Vue.js, Tailwind CSS, Bootstrap 5. Débutant : Angular, TypeScript. L'interface, le rendu et l'expérience utilisateur."
   },
   {
     "id": "backend",
     "title": "Backend",
     "section": "skill-backend",
     "keywords": [
-      "php",
+      "php 8+",
       "java",
       "laravel",
       "flightphp",
@@ -117,47 +139,7 @@ export default [
       "technologies",
       "skills"
     ],
-    "text": "PHP, Java, Laravel, FlightPHP, CodeIgniter, Spring, Spring Boot, Python, Node.js. Avancé : PHP, Java. Intermédiaire : Laravel, FlightPHP, CodeIgniter, Spring, Spring Boot, Python. Débutant : Node.js. La logique, l'architecture et les données."
-  },
-  {
-    "id": "frontend",
-    "title": "Frontend",
-    "section": "skill-frontend",
-    "keywords": [
-      "html5",
-      "css3",
-      "javascript",
-      "bootstrap",
-      "react",
-      "angular",
-      "typescript",
-      "tailwind",
-      "competences",
-      "niveau",
-      "stack",
-      "technologies",
-      "skills"
-    ],
-    "text": "HTML5, CSS3, JavaScript, Bootstrap, React, Angular, TypeScript, Tailwind. Avancé : HTML5, CSS3, JavaScript. Intermédiaire : Bootstrap. Débutant : React, Angular, TypeScript, Tailwind. L'interface, le rendu et l'expérience utilisateur."
-  },
-  {
-    "id": "architecture",
-    "title": "Architecture & Concepts",
-    "section": "skill-architecture",
-    "keywords": [
-      "mvc",
-      "poo avancée",
-      "rest api",
-      "client-serveur",
-      "authentification",
-      "dao",
-      "competences",
-      "niveau",
-      "stack",
-      "technologies",
-      "skills"
-    ],
-    "text": "MVC, POO avancée, REST API, Client-Serveur, Authentification, DAO. Avancé : MVC, POO avancée, REST API, Client-Serveur. Intermédiaire : Authentification. Débutant : DAO. Patrons de conception et bonnes pratiques."
+    "text": "PHP 8+, Java, Laravel, FlightPHP, CodeIgniter, Spring, Spring Boot, Python, Node.js. Avancé : PHP 8+, Java. Intermédiaire : Laravel, FlightPHP, CodeIgniter, Spring, Spring Boot, Python, Node.js. Débutant : . La logique, l'architecture et les données."
   },
   {
     "id": "databases",
@@ -165,9 +147,11 @@ export default [
     "section": "skill-databases",
     "keywords": [
       "mysql",
+      "sql",
       "postgresql",
       "sqlite",
       "oracle",
+      "redis",
       "microsoft sql server",
       "competences",
       "niveau",
@@ -175,7 +159,7 @@ export default [
       "technologies",
       "skills"
     ],
-    "text": "MySQL, PostgreSQL, SQLite, Oracle, Microsoft SQL Server. Avancé : MySQL. Intermédiaire : PostgreSQL, SQLite. Débutant : Oracle, Microsoft SQL Server. Stockage et persistance."
+    "text": "MySQL, SQL, PostgreSQL, SQLite, Oracle, Redis, Microsoft SQL Server. Avancé : MySQL. Intermédiaire : SQL, PostgreSQL, SQLite, Oracle, Redis. Débutant : Microsoft SQL Server. Stockage, persistance et mise en cache."
   },
   {
     "id": "outils",
@@ -183,15 +167,25 @@ export default [
     "section": "skill-outils",
     "keywords": [
       "xampp",
-      "tomcat",
+      "apache tomcat",
       "opencode",
+      "opencode cli",
       "gemini cli",
       "codex cli",
       "git",
+      "github",
+      "gitlab",
       "docker",
       "maven",
+      "gradle",
+      "composer",
+      "npm",
       "linux (ubuntu)",
+      "vs code",
       "dbeaver",
+      "apache http server",
+      "antigravity cli",
+      "github copilot",
       "filezilla",
       "windows 11",
       "cline",
@@ -202,7 +196,36 @@ export default [
       "technologies",
       "skills"
     ],
-    "text": "XAMPP, Tomcat, Opencode, Gemini CLI, Codex CLI, Git, Docker, Maven, Linux (Ubuntu), DBeaver, FileZilla, Windows 11, Cline, Ollama. Avancé : XAMPP, Tomcat, Opencode, Gemini CLI, Codex CLI. Intermédiaire : Git, Docker, Maven, Linux (Ubuntu). Débutant : DBeaver, FileZilla, Windows 11, Cline, Ollama. Environnement de développement et IA."
+    "text": "XAMPP, Apache Tomcat, Opencode, OpenCode CLI, Gemini CLI, Codex CLI, Git, GitHub, GitLab, Docker, Maven, Gradle, Composer, npm, Linux (Ubuntu), VS Code, DBeaver, Apache HTTP Server, Antigravity CLI, GitHub Copilot, FileZilla, Windows 11, Cline, Ollama. Avancé : XAMPP, Apache Tomcat, Opencode, OpenCode CLI, Gemini CLI, Codex CLI. Intermédiaire : Git, GitHub, GitLab, Docker, Maven, Gradle, Composer, npm, Linux (Ubuntu), VS Code, DBeaver, Apache HTTP Server, Antigravity CLI, GitHub Copilot. Débutant : FileZilla, Windows 11, Cline, Ollama. Environnement de développement, DevOps et assistants IA."
+  },
+  {
+    "id": "architecture",
+    "title": "Architecture & Concepts",
+    "section": "skill-architecture",
+    "keywords": [
+      "poo avancée",
+      "mvc",
+      "rest api",
+      "client-serveur",
+      "authentification & autorisation",
+      "layered architecture",
+      "microservices",
+      "middleware",
+      "cors",
+      "jwt",
+      "caching",
+      "rate limiting",
+      "lazy loading",
+      "database indexing",
+      "optimisation des requêtes n+1",
+      "dao",
+      "competences",
+      "niveau",
+      "stack",
+      "technologies",
+      "skills"
+    ],
+    "text": "POO avancée, MVC, REST API, Client-Serveur, Authentification & Autorisation, Layered Architecture, Microservices, Middleware, CORS, JWT, Caching, Rate Limiting, Lazy Loading, Database Indexing, Optimisation des requêtes N+1, DAO. Avancé : POO avancée, MVC, REST API, Client-Serveur. Intermédiaire : Authentification & Autorisation, Layered Architecture, Microservices, Middleware, CORS, JWT, Caching, Rate Limiting, Lazy Loading, Database Indexing, Optimisation des requêtes N+1. Débutant : DAO. Patrons de conception, API et bonnes pratiques."
   },
   {
     "id": "family-private",
@@ -386,6 +409,6 @@ export default [
       "codingame",
       "entreprise"
     ],
-    "text": "Stagiaire développeur WordPress — Mada Creative Agency, Juin — Nov. 2024. Intégration et personnalisation de pages WordPress en HTML/CSS, adaptation responsive, optimisation SEO et gestion de contenu.\nHackathon CodinGame / Orange — Concours d’optimisation algorithmique, Décembre 2025. Participation à un concours d’optimisation algorithmique."
+    "text": "PanAfrican Robotics Competition — Dakar, Sénégal · Équipe FOSA, 2 — 7 nov. 2026. Membre de l’équipe FOSA, finaliste de la plus grande compétition de robotique d’Afrique.\nHackathon CodinGame & Orange D.C. — Concours d’optimisation algorithmique, Décembre 2025. Participation à un concours d’optimisation algorithmique et de résolution de problème.\nStagiaire intégrateur WordPress — Mada Creative Agency, Juin — Nov. 2024. Intégration de pages sous Elementor et personnalisation avec HTML/CSS, adaptation responsive, optimisation SEO et gestion de contenu."
   }
 ];
